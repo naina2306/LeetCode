@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T15:53:26.391Z",
+  "updatedAt": "2026-12-17T15:54:25.357Z",
   "problems": [
     {
       "frontendId": "11",
@@ -64,6 +64,26 @@
           "path": "0125-valid-palindrome/0125-valid-palindrome.java",
           "sha": "0aa5cd84c3fd41aadcb5739e7b9c4e0c78d79da0",
           "lastSyncedAt": "2026-12-17T15:51:36.686Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "problemName": "0189-rotate-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+      "folderPath": "0189-rotate-array/",
+      "readmePath": "0189-rotate-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0189-rotate-array.java",
+          "path": "0189-rotate-array/0189-rotate-array.java",
+          "sha": "c77ff5a15e47c48cd35fddcd47ef451159337fcc",
+          "lastSyncedAt": "2026-12-17T15:54:25.357Z"
         }
       ]
     }
