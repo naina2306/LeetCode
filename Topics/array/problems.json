@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T15:39:08.891Z",
+  "updatedAt": "2026-12-18T15:39:16.236Z",
   "problems": [
     {
       "frontendId": "1",
@@ -63,7 +63,7 @@
           "filename": "0026-remove-duplicates-from-sorted-array.java",
           "path": "0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java",
           "sha": "34d0580ee5a1c2f65ed810b4575805a4545e2db1",
-          "lastSyncedAt": "2026-12-17T15:52:10.643Z"
+          "lastSyncedAt": "2026-12-18T15:39:16.236Z"
         }
       ]
     },
