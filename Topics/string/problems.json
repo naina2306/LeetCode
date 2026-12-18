@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-18T15:38:10.187Z",
+  "updatedAt": "2026-12-18T15:38:24.640Z",
   "problems": [
     {
       "frontendId": "49",
@@ -44,6 +44,26 @@
           "path": "0125-valid-palindrome/0125-valid-palindrome.java",
           "sha": "0aa5cd84c3fd41aadcb5739e7b9c4e0c78d79da0",
           "lastSyncedAt": "2026-12-17T15:51:36.686Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "205",
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "problemName": "0205-isomorphic-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/isomorphic-strings/",
+      "folderPath": "0205-isomorphic-strings/",
+      "readmePath": "0205-isomorphic-strings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0205-isomorphic-strings.java",
+          "path": "0205-isomorphic-strings/0205-isomorphic-strings.java",
+          "sha": "4405068c258f28b563daad920b5c9ec64dadc421",
+          "lastSyncedAt": "2026-12-18T15:38:24.640Z"
         }
       ]
     },
