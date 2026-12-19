@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 21 | 13 | 8 | 0 |
+| 22 | 13 | 9 | 0 |
 
 ## Activity
 
@@ -20,29 +20,29 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 4 |
 | 2026-12-17 | 3 |
 | 2026-12-18 | 3 |
-| 2026-12-19 | 1 |
+| 2026-12-19 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 17 | 81% |
-| Hash Table | 8 | 38% |
-| Two Pointers | 6 | 29% |
-| Sorting | 5 | 24% |
-| String | 5 | 24% |
-| Binary Search | 3 | 14% |
+| Array | 18 | 82% |
+| Hash Table | 8 | 36% |
+| Two Pointers | 7 | 32% |
+| Sorting | 5 | 23% |
+| String | 5 | 23% |
+| Binary Search | 4 | 18% |
 | Dynamic Programming | 3 | 14% |
 | Prefix Sum | 3 | 14% |
-| Divide and Conquer | 2 | 10% |
-| Queue | 2 | 10% |
+| Divide and Conquer | 2 | 9% |
+| Queue | 2 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 17 |
-| [Binary Search](Topics/binary-search/) | 3 |
+| [Array](Topics/array/) | 18 |
+| [Binary Search](Topics/binary-search/) | 4 |
 | [Counting](Topics/counting/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
@@ -56,5 +56,5 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 5 |
 | [String](Topics/string/) | 5 |
-| [Two Pointers](Topics/two-pointers/) | 6 |
+| [Two Pointers](Topics/two-pointers/) | 7 |
 <!---LeetHub Summary End-->
