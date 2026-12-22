@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 27 | 16 | 11 | 0 |
+| 28 | 17 | 11 | 0 |
 
 ## Activity
 
@@ -23,18 +23,18 @@ Contains topicwise list of solved problems.
 | 2026-12-19 | 2 |
 | 2026-12-20 | 2 |
 | 2026-12-21 | 2 |
-| 2026-12-22 | 1 |
+| 2026-12-22 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 22 | 81% |
-| Hash Table | 9 | 33% |
-| Binary Search | 7 | 26% |
-| Two Pointers | 7 | 26% |
-| String | 6 | 22% |
-| Sorting | 5 | 19% |
+| Array | 22 | 79% |
+| Hash Table | 9 | 32% |
+| Binary Search | 8 | 29% |
+| Two Pointers | 7 | 25% |
+| String | 6 | 21% |
+| Sorting | 5 | 18% |
 | Dynamic Programming | 3 | 11% |
 | Prefix Sum | 3 | 11% |
 | Sliding Window | 3 | 11% |
@@ -45,14 +45,15 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Array](Topics/array/) | 22 |
-| [Binary Search](Topics/binary-search/) | 7 |
+| [Binary Search](Topics/binary-search/) | 8 |
 | [Counting](Topics/counting/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 9 |
-| [Math](Topics/math/) | 1 |
+| [Math](Topics/math/) | 2 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
+| [Newton's Method](Topics/newtons-method/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Queue](Topics/queue/) | 2 |
 | [Simulation](Topics/simulation/) | 1 |
