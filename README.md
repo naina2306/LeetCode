@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 26 | 16 | 10 | 0 |
+| 27 | 16 | 11 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 6 days | 6 days | 8 |
+| 7 days | 7 days | 9 |
 
 | Date | Problems |
 | --- | ---: |
@@ -23,28 +23,29 @@ Contains topicwise list of solved problems.
 | 2026-12-19 | 2 |
 | 2026-12-20 | 2 |
 | 2026-12-21 | 2 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 21 | 81% |
-| Hash Table | 9 | 35% |
-| Two Pointers | 7 | 27% |
-| Binary Search | 6 | 23% |
-| String | 6 | 23% |
+| Array | 22 | 81% |
+| Hash Table | 9 | 33% |
+| Binary Search | 7 | 26% |
+| Two Pointers | 7 | 26% |
+| String | 6 | 22% |
 | Sorting | 5 | 19% |
-| Dynamic Programming | 3 | 12% |
-| Prefix Sum | 3 | 12% |
-| Sliding Window | 3 | 12% |
-| Divide and Conquer | 2 | 8% |
+| Dynamic Programming | 3 | 11% |
+| Prefix Sum | 3 | 11% |
+| Sliding Window | 3 | 11% |
+| Divide and Conquer | 2 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 21 |
-| [Binary Search](Topics/binary-search/) | 6 |
+| [Array](Topics/array/) | 22 |
+| [Binary Search](Topics/binary-search/) | 7 |
 | [Counting](Topics/counting/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
