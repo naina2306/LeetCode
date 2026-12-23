@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 30 | 18 | 12 | 0 |
+| 31 | 19 | 12 | 0 |
 
 ## Activity
 
@@ -24,28 +24,28 @@ Contains topicwise list of solved problems.
 | 2026-12-20 | 2 |
 | 2026-12-21 | 2 |
 | 2026-12-22 | 2 |
-| 2026-12-23 | 2 |
+| 2026-12-23 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 22 | 73% |
-| Hash Table | 9 | 30% |
-| Binary Search | 8 | 27% |
+| Array | 23 | 74% |
+| Hash Table | 10 | 32% |
+| Binary Search | 8 | 26% |
 | String | 7 | 23% |
 | Two Pointers | 7 | 23% |
-| Sorting | 5 | 17% |
+| Sorting | 5 | 16% |
 | Dynamic Programming | 3 | 10% |
 | Prefix Sum | 3 | 10% |
 | Sliding Window | 3 | 10% |
-| Divide and Conquer | 2 | 7% |
+| Stack | 3 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 22 |
+| [Array](Topics/array/) | 23 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Counting](Topics/counting/) | 1 |
@@ -53,16 +53,17 @@ Contains topicwise list of solved problems.
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 9 |
+| [Hash Table](Topics/hash-table/) | 10 |
 | [Math](Topics/math/) | 2 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Queue](Topics/queue/) | 2 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 5 |
-| [Stack](Topics/stack/) | 2 |
+| [Stack](Topics/stack/) | 3 |
 | [String](Topics/string/) | 7 |
 | [Two Pointers](Topics/two-pointers/) | 7 |
 <!---LeetHub Summary End-->
