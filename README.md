@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 29 | 18 | 11 | 0 |
+| 30 | 18 | 12 | 0 |
 
 ## Activity
 
@@ -24,17 +24,17 @@ Contains topicwise list of solved problems.
 | 2026-12-20 | 2 |
 | 2026-12-21 | 2 |
 | 2026-12-22 | 2 |
-| 2026-12-23 | 1 |
+| 2026-12-23 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 22 | 76% |
-| Hash Table | 9 | 31% |
-| Binary Search | 8 | 28% |
-| String | 7 | 24% |
-| Two Pointers | 7 | 24% |
+| Array | 22 | 73% |
+| Hash Table | 9 | 30% |
+| Binary Search | 8 | 27% |
+| String | 7 | 23% |
+| Two Pointers | 7 | 23% |
 | Sorting | 5 | 17% |
 | Dynamic Programming | 3 | 10% |
 | Prefix Sum | 3 | 10% |
@@ -49,6 +49,7 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Counting](Topics/counting/) | 1 |
+| [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Greedy](Topics/greedy/) | 1 |
@@ -61,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 5 |
-| [Stack](Topics/stack/) | 1 |
+| [Stack](Topics/stack/) | 2 |
 | [String](Topics/string/) | 7 |
 | [Two Pointers](Topics/two-pointers/) | 7 |
 <!---LeetHub Summary End-->
