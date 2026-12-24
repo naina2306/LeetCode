@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 32 | 20 | 12 | 0 |
+| 33 | 20 | 13 | 0 |
 
 ## Activity
 
@@ -25,19 +25,19 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 2 |
 | 2026-12-22 | 2 |
 | 2026-12-23 | 3 |
-| 2026-12-24 | 1 |
+| 2026-12-24 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 24 | 75% |
-| Hash Table | 10 | 31% |
-| Binary Search | 8 | 25% |
-| String | 7 | 22% |
-| Two Pointers | 7 | 22% |
-| Sorting | 5 | 16% |
-| Stack | 4 | 13% |
+| Array | 25 | 76% |
+| Hash Table | 10 | 30% |
+| Binary Search | 8 | 24% |
+| String | 7 | 21% |
+| Two Pointers | 7 | 21% |
+| Sorting | 5 | 15% |
+| Stack | 5 | 15% |
 | Dynamic Programming | 3 | 9% |
 | Prefix Sum | 3 | 9% |
 | Sliding Window | 3 | 9% |
@@ -46,7 +46,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 24 |
+| [Array](Topics/array/) | 25 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Counting](Topics/counting/) | 1 |
@@ -57,14 +57,14 @@ Contains topicwise list of solved problems.
 | [Hash Table](Topics/hash-table/) | 10 |
 | [Math](Topics/math/) | 2 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
-| [Monotonic Stack](Topics/monotonic-stack/) | 1 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Queue](Topics/queue/) | 2 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 5 |
-| [Stack](Topics/stack/) | 4 |
+| [Stack](Topics/stack/) | 5 |
 | [String](Topics/string/) | 7 |
 | [Two Pointers](Topics/two-pointers/) | 7 |
 <!---LeetHub Summary End-->
