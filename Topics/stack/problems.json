@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-24T18:04:21.190Z",
+  "updatedAt": "2026-12-24T18:05:36.735Z",
   "problems": [
     {
       "frontendId": "20",
@@ -84,6 +84,26 @@
           "path": "0682-baseball-game/0682-baseball-game.java",
           "sha": "4df8af950e3947c1e06d14148e2631d7b3cb316f",
           "lastSyncedAt": "2026-12-24T18:04:21.190Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "739",
+      "title": "Daily Temperatures",
+      "slug": "daily-temperatures",
+      "problemName": "0739-daily-temperatures",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/daily-temperatures/",
+      "folderPath": "0739-daily-temperatures/",
+      "readmePath": "0739-daily-temperatures/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0739-daily-temperatures.java",
+          "path": "0739-daily-temperatures/0739-daily-temperatures.java",
+          "sha": "90d6f6063127b2269531cd8ebdba31c17dd34324",
+          "lastSyncedAt": "2026-12-24T18:05:36.735Z"
         }
       ]
     }
