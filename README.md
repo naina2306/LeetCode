@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 31 | 19 | 12 | 0 |
+| 32 | 20 | 12 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 8 days | 8 days | 10 |
+| 9 days | 9 days | 11 |
 
 | Date | Problems |
 | --- | ---: |
@@ -25,27 +25,28 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 2 |
 | 2026-12-22 | 2 |
 | 2026-12-23 | 3 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 23 | 74% |
-| Hash Table | 10 | 32% |
-| Binary Search | 8 | 26% |
-| String | 7 | 23% |
-| Two Pointers | 7 | 23% |
+| Array | 24 | 75% |
+| Hash Table | 10 | 31% |
+| Binary Search | 8 | 25% |
+| String | 7 | 22% |
+| Two Pointers | 7 | 22% |
 | Sorting | 5 | 16% |
-| Dynamic Programming | 3 | 10% |
-| Prefix Sum | 3 | 10% |
-| Sliding Window | 3 | 10% |
-| Stack | 3 | 10% |
+| Stack | 4 | 13% |
+| Dynamic Programming | 3 | 9% |
+| Prefix Sum | 3 | 9% |
+| Sliding Window | 3 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 23 |
+| [Array](Topics/array/) | 24 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Counting](Topics/counting/) | 1 |
@@ -60,10 +61,10 @@ Contains topicwise list of solved problems.
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Queue](Topics/queue/) | 2 |
-| [Simulation](Topics/simulation/) | 1 |
+| [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 5 |
-| [Stack](Topics/stack/) | 3 |
+| [Stack](Topics/stack/) | 4 |
 | [String](Topics/string/) | 7 |
 | [Two Pointers](Topics/two-pointers/) | 7 |
 <!---LeetHub Summary End-->
