@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 33 | 20 | 13 | 0 |
+| 34 | 21 | 13 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 9 days | 9 days | 11 |
+| 10 days | 10 days | 12 |
 
 | Date | Problems |
 | --- | ---: |
@@ -26,13 +26,14 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 2 |
 | 2026-12-23 | 3 |
 | 2026-12-24 | 2 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 25 | 76% |
-| Hash Table | 10 | 30% |
+| Array | 25 | 74% |
+| Hash Table | 10 | 29% |
 | Binary Search | 8 | 24% |
 | String | 7 | 21% |
 | Two Pointers | 7 | 21% |
@@ -55,12 +56,14 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 10 |
+| [Linked List](Topics/linked-list/) | 1 |
 | [Math](Topics/math/) | 2 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Queue](Topics/queue/) | 2 |
+| [Recursion](Topics/recursion/) | 1 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 5 |
