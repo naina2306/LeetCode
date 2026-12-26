@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 35 | 22 | 13 | 0 |
+| 36 | 22 | 14 | 0 |
 
 ## Activity
 
@@ -27,22 +27,22 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 3 |
 | 2026-12-24 | 2 |
 | 2026-12-25 | 1 |
-| 2026-12-26 | 1 |
+| 2026-12-26 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 25 | 71% |
-| Hash Table | 10 | 29% |
-| Binary Search | 8 | 23% |
-| Two Pointers | 8 | 23% |
-| String | 7 | 20% |
+| Array | 25 | 69% |
+| Hash Table | 10 | 28% |
+| Two Pointers | 9 | 25% |
+| Binary Search | 8 | 22% |
+| String | 7 | 19% |
 | Sorting | 5 | 14% |
 | Stack | 5 | 14% |
-| Dynamic Programming | 3 | 9% |
-| Prefix Sum | 3 | 9% |
-| Sliding Window | 3 | 9% |
+| Dynamic Programming | 3 | 8% |
+| Linked List | 3 | 8% |
+| Prefix Sum | 3 | 8% |
 
 ## Topics
 
@@ -57,7 +57,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 3 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 10 |
-| [Linked List](Topics/linked-list/) | 2 |
+| [Linked List](Topics/linked-list/) | 3 |
 | [Math](Topics/math/) | 2 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
@@ -70,5 +70,5 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 5 |
 | [String](Topics/string/) | 7 |
-| [Two Pointers](Topics/two-pointers/) | 8 |
+| [Two Pointers](Topics/two-pointers/) | 9 |
 <!---LeetHub Summary End-->
