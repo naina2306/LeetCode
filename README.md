@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 37 | 23 | 14 | 0 |
+| 38 | 24 | 14 | 0 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-24 | 2 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 2 |
-| 2026-12-27 | 1 |
+| 2026-12-27 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 25 | 68% |
-| Hash Table | 10 | 27% |
+| Array | 25 | 66% |
+| Hash Table | 10 | 26% |
 | Two Pointers | 9 | 24% |
-| Binary Search | 8 | 22% |
-| String | 7 | 19% |
-| Sorting | 5 | 14% |
-| Stack | 5 | 14% |
-| Dynamic Programming | 4 | 11% |
+| Binary Search | 8 | 21% |
+| String | 7 | 18% |
+| Dynamic Programming | 5 | 13% |
+| Sorting | 5 | 13% |
+| Stack | 5 | 13% |
+| Math | 4 | 11% |
 | Linked List | 3 | 8% |
-| Math | 3 | 8% |
 
 ## Topics
 
@@ -55,12 +55,12 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 1 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 4 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 10 |
 | [Linked List](Topics/linked-list/) | 3 |
-| [Math](Topics/math/) | 3 |
-| [Memoization](Topics/memoization/) | 1 |
+| [Math](Topics/math/) | 4 |
+| [Memoization](Topics/memoization/) | 2 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
