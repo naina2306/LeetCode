@@ -5,8 +5,28 @@
     "name": "Backtracking",
     "tagId": "14"
   },
-  "updatedAt": "2026-12-28T18:07:45.045Z",
+  "updatedAt": "2026-12-28T18:09:38.642Z",
   "problems": [
+    {
+      "frontendId": "46",
+      "title": "Permutations",
+      "slug": "permutations",
+      "problemName": "0046-permutations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutations/",
+      "folderPath": "0046-permutations/",
+      "readmePath": "0046-permutations/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0046-permutations.java",
+          "path": "0046-permutations/0046-permutations.java",
+          "sha": "fc0391acc3ed88cf7f606a8d26424d867c750b02",
+          "lastSyncedAt": "2026-12-28T18:09:38.642Z"
+        }
+      ]
+    },
     {
       "frontendId": "78",
       "title": "Subsets",
