@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 40 | 24 | 16 | 0 |
+| 42 | 25 | 17 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 13 days | 13 days | 15 |
+| 14 days | 14 days | 16 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-14 | 3 |
 | 2026-12-16 | 4 |
 | 2026-12-17 | 3 |
 | 2026-12-18 | 3 |
@@ -28,36 +27,40 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 1 |
 | 2026-12-26 | 2 |
 | 2026-12-27 | 2 |
-| 2026-12-28 | 2 |
+| 2026-12-28 | 3 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 27 | 68% |
-| Hash Table | 10 | 25% |
-| Two Pointers | 9 | 23% |
-| Binary Search | 8 | 20% |
-| String | 7 | 18% |
-| Dynamic Programming | 5 | 13% |
-| Sorting | 5 | 13% |
-| Stack | 5 | 13% |
+| Array | 27 | 64% |
+| Hash Table | 10 | 24% |
+| Two Pointers | 9 | 21% |
+| Binary Search | 8 | 19% |
+| String | 8 | 19% |
+| Dynamic Programming | 6 | 14% |
+| Sorting | 5 | 12% |
+| Stack | 5 | 12% |
 | Math | 4 | 10% |
-| Linked List | 3 | 8% |
+| Backtracking | 3 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Array](Topics/array/) | 27 |
-| [Backtracking](Topics/backtracking/) | 2 |
+| [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 8 |
+| [Binary Tree](Topics/binary-tree/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
-| [Bracket Sequences](Topics/bracket-sequences/) | 1 |
+| [Bracket Sequences](Topics/bracket-sequences/) | 2 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 1 |
 | [Counting](Topics/counting/) | 1 |
+| [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 5 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 10 |
 | [Linked List](Topics/linked-list/) | 3 |
@@ -73,6 +76,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 5 |
-| [String](Topics/string/) | 7 |
+| [String](Topics/string/) | 8 |
+| [Tree](Topics/tree/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 9 |
 <!---LeetHub Summary End-->
