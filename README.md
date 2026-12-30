@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 44 | 26 | 18 | 0 |
+| 45 | 27 | 18 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 14 days | 14 days | 16 |
+| 15 days | 15 days | 17 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-16 | 4 |
 | 2026-12-17 | 3 |
 | 2026-12-18 | 3 |
 | 2026-12-19 | 2 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-27 | 2 |
 | 2026-12-28 | 3 |
 | 2026-12-29 | 3 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 27 | 61% |
-| Hash Table | 10 | 23% |
+| Array | 27 | 60% |
+| Hash Table | 10 | 22% |
 | Two Pointers | 9 | 20% |
 | Binary Search | 8 | 18% |
 | String | 8 | 18% |
-| Dynamic Programming | 6 | 14% |
+| Dynamic Programming | 6 | 13% |
 | Sorting | 5 | 11% |
 | Stack | 5 | 11% |
-| Math | 4 | 9% |
-| Backtracking | 3 | 7% |
+| Binary Tree | 4 | 9% |
+| Breadth-First Search | 4 | 9% |
 
 ## Topics
 
@@ -52,12 +52,12 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 27 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 8 |
-| [Binary Tree](Topics/binary-tree/) | 3 |
+| [Binary Tree](Topics/binary-tree/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 3 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 4 |
 | [Counting](Topics/counting/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 2 |
+| [Depth-First Search](Topics/depth-first-search/) | 3 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
@@ -77,6 +77,6 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 5 |
 | [String](Topics/string/) | 8 |
-| [Tree](Topics/tree/) | 3 |
+| [Tree](Topics/tree/) | 4 |
 | [Two Pointers](Topics/two-pointers/) | 9 |
 <!---LeetHub Summary End-->
