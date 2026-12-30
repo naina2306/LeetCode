@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 46 | 28 | 18 | 0 |
+| 47 | 29 | 18 | 0 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-27 | 2 |
 | 2026-12-28 | 3 |
 | 2026-12-29 | 3 |
-| 2026-12-30 | 2 |
+| 2026-12-30 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 27 | 59% |
-| Hash Table | 10 | 22% |
-| Two Pointers | 9 | 20% |
+| Array | 27 | 57% |
+| Hash Table | 10 | 21% |
+| Two Pointers | 9 | 19% |
 | Binary Search | 8 | 17% |
 | String | 8 | 17% |
+| Binary Tree | 6 | 13% |
 | Dynamic Programming | 6 | 13% |
-| Binary Tree | 5 | 11% |
+| Tree | 6 | 13% |
 | Breadth-First Search | 5 | 11% |
-| Sorting | 5 | 11% |
-| Stack | 5 | 11% |
+| Depth-First Search | 5 | 11% |
 
 ## Topics
 
@@ -52,14 +52,15 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 27 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 8 |
-| [Binary Tree](Topics/binary-tree/) | 5 |
+| [Binary Tree](Topics/binary-tree/) | 6 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 5 |
 | [Counting](Topics/counting/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 4 |
+| [Depth-First Search](Topics/depth-first-search/) | 5 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
+| [DP on Trees](Topics/dp-on-trees/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 10 |
@@ -77,6 +78,6 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 5 |
 | [String](Topics/string/) | 8 |
-| [Tree](Topics/tree/) | 5 |
+| [Tree](Topics/tree/) | 6 |
 | [Two Pointers](Topics/two-pointers/) | 9 |
 <!---LeetHub Summary End-->
