@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 48 | 30 | 18 | 0 |
+| 49 | 30 | 19 | 0 |
 
 ## Activity
 
@@ -28,20 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-28 | 3 |
 | 2026-12-29 | 3 |
 | 2026-12-30 | 3 |
-| 2026-12-31 | 1 |
+| 2026-12-31 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 27 | 56% |
-| Hash Table | 10 | 21% |
-| Two Pointers | 9 | 19% |
-| Binary Search | 8 | 17% |
-| String | 8 | 17% |
-| Binary Tree | 7 | 15% |
-| Tree | 7 | 15% |
-| Dynamic Programming | 6 | 13% |
+| Array | 27 | 55% |
+| Hash Table | 10 | 20% |
+| Two Pointers | 9 | 18% |
+| Binary Search | 8 | 16% |
+| Binary Tree | 8 | 16% |
+| String | 8 | 16% |
+| Tree | 8 | 16% |
+| Dynamic Programming | 6 | 12% |
 | Breadth-First Search | 5 | 10% |
 | Depth-First Search | 5 | 10% |
 
@@ -52,8 +52,8 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 27 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 8 |
-| [Binary Search Tree](Topics/binary-search-tree/) | 1 |
-| [Binary Tree](Topics/binary-tree/) | 7 |
+| [Binary Search Tree](Topics/binary-search-tree/) | 2 |
+| [Binary Tree](Topics/binary-tree/) | 8 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 5 |
@@ -79,6 +79,6 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 5 |
 | [Stack](Topics/stack/) | 5 |
 | [String](Topics/string/) | 8 |
-| [Tree](Topics/tree/) | 7 |
+| [Tree](Topics/tree/) | 8 |
 | [Two Pointers](Topics/two-pointers/) | 9 |
 <!---LeetHub Summary End-->
