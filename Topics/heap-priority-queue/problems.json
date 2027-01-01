@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2027-01-01T17:56:39.080Z",
+  "updatedAt": "2027-01-01T17:58:36.853Z",
   "problems": [
     {
       "frontendId": "215",
@@ -44,6 +44,26 @@
           "path": "0703-kth-largest-element-in-a-stream/0703-kth-largest-element-in-a-stream.java",
           "sha": "6ee3b28d0b2a7d285a8d218338989b56adafb515",
           "lastSyncedAt": "2027-01-01T17:54:20.923Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1046",
+      "title": "Last Stone Weight",
+      "slug": "last-stone-weight",
+      "problemName": "1046-last-stone-weight",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/last-stone-weight/",
+      "folderPath": "1046-last-stone-weight/",
+      "readmePath": "1046-last-stone-weight/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1046-last-stone-weight.java",
+          "path": "1046-last-stone-weight/1046-last-stone-weight.java",
+          "sha": "da0b0a4b6d06ac99753e736d4028f3aa879c2677",
+          "lastSyncedAt": "2027-01-01T17:58:36.853Z"
         }
       ]
     }
