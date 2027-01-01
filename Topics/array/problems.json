@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T17:56:39.080Z",
+  "updatedAt": "2027-01-01T17:58:36.853Z",
   "problems": [
     {
       "frontendId": "1",
@@ -504,6 +504,26 @@
           "path": "0918-maximum-sum-circular-subarray/0918-maximum-sum-circular-subarray.java",
           "sha": "b88410340ddbf90a2f8ff0869b1e4e19029f1747",
           "lastSyncedAt": "2026-12-18T15:39:59.053Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1046",
+      "title": "Last Stone Weight",
+      "slug": "last-stone-weight",
+      "problemName": "1046-last-stone-weight",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/last-stone-weight/",
+      "folderPath": "1046-last-stone-weight/",
+      "readmePath": "1046-last-stone-weight/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1046-last-stone-weight.java",
+          "path": "1046-last-stone-weight/1046-last-stone-weight.java",
+          "sha": "da0b0a4b6d06ac99753e736d4028f3aa879c2677",
+          "lastSyncedAt": "2027-01-01T17:58:36.853Z"
         }
       ]
     },
