@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 51 | 31 | 20 | 0 |
+| 52 | 31 | 21 | 0 |
 
 ## Activity
 
@@ -28,28 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-29 | 3 |
 | 2026-12-30 | 3 |
 | 2026-12-31 | 3 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 27 | 53% |
-| Binary Tree | 10 | 20% |
-| Hash Table | 10 | 20% |
-| Tree | 10 | 20% |
-| Two Pointers | 9 | 18% |
-| Binary Search | 8 | 16% |
-| String | 8 | 16% |
+| Array | 28 | 54% |
+| Binary Tree | 10 | 19% |
+| Hash Table | 10 | 19% |
+| Tree | 10 | 19% |
+| Two Pointers | 9 | 17% |
+| Binary Search | 8 | 15% |
+| String | 8 | 15% |
 | Depth-First Search | 6 | 12% |
 | Dynamic Programming | 6 | 12% |
-| Breadth-First Search | 5 | 10% |
+| Sorting | 6 | 12% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 27 |
+| [Array](Topics/array/) | 28 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 4 |
@@ -61,12 +61,12 @@ Contains topicwise list of solved problems.
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 6 |
 | [Design](Topics/design/) | 2 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 10 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
 | [Linked List](Topics/linked-list/) | 3 |
 | [Math](Topics/math/) | 4 |
 | [Memoization](Topics/memoization/) | 2 |
@@ -75,10 +75,11 @@ Contains topicwise list of solved problems.
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Queue](Topics/queue/) | 2 |
+| [Quickselect](Topics/quickselect/) | 1 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
-| [Sorting](Topics/sorting/) | 5 |
+| [Sorting](Topics/sorting/) | 6 |
 | [Stack](Topics/stack/) | 5 |
 | [String](Topics/string/) | 8 |
 | [Tree](Topics/tree/) | 10 |
