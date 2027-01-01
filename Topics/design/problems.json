@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-23T15:52:14.542Z",
+  "updatedAt": "2027-01-01T17:54:20.923Z",
   "problems": [
     {
       "frontendId": "155",
@@ -24,6 +24,26 @@
           "path": "0155-min-stack/0155-min-stack.java",
           "sha": "a983ac3d9662860f684d457e273e32ecdeb6ce3f",
           "lastSyncedAt": "2026-12-23T15:52:14.542Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "703",
+      "title": "Kth Largest Element in a Stream",
+      "slug": "kth-largest-element-in-a-stream",
+      "problemName": "0703-kth-largest-element-in-a-stream",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+      "folderPath": "0703-kth-largest-element-in-a-stream/",
+      "readmePath": "0703-kth-largest-element-in-a-stream/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0703-kth-largest-element-in-a-stream.java",
+          "path": "0703-kth-largest-element-in-a-stream/0703-kth-largest-element-in-a-stream.java",
+          "sha": "6ee3b28d0b2a7d285a8d218338989b56adafb515",
+          "lastSyncedAt": "2027-01-01T17:54:20.923Z"
         }
       ]
     }
