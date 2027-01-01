@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 52 | 31 | 21 | 0 |
+| 53 | 32 | 21 | 0 |
 
 ## Activity
 
@@ -28,28 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-29 | 3 |
 | 2026-12-30 | 3 |
 | 2026-12-31 | 3 |
-| 2027-01-01 | 2 |
+| 2027-01-01 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 28 | 54% |
+| Array | 29 | 55% |
 | Binary Tree | 10 | 19% |
 | Hash Table | 10 | 19% |
 | Tree | 10 | 19% |
 | Two Pointers | 9 | 17% |
 | Binary Search | 8 | 15% |
 | String | 8 | 15% |
-| Depth-First Search | 6 | 12% |
-| Dynamic Programming | 6 | 12% |
-| Sorting | 6 | 12% |
+| Depth-First Search | 6 | 11% |
+| Dynamic Programming | 6 | 11% |
+| Sorting | 6 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 28 |
+| [Array](Topics/array/) | 29 |
 | [Backtracking](Topics/backtracking/) | 3 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 4 |
@@ -66,7 +66,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 10 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Linked List](Topics/linked-list/) | 3 |
 | [Math](Topics/math/) | 4 |
 | [Memoization](Topics/memoization/) | 2 |
